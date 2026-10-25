@@ -22,7 +22,12 @@ tile_set = ExtResource("1_uyldh")
 position = Vector2(171, 165)
 
 [connection signal="body_entered" from="tml_present/BounceTile" to="tml_present/BounceTile" method="_on_body_entered"]
-[connection signal="body_entered" from="tml_present/@Area2D@74847" to="tml_present/@Area2D@74847" method="_on_body_entered"]
+[connection signal="body_exited" from="tml_present/BounceTile" to="tml_present/BounceTile" method="_on_body_exited"]
+[connection signal="body_entered" from="tml_present/@Area2D@85400" to="tml_present/@Area2D@85400" method="_on_body_entered"]
+[connection signal="body_exited" from="tml_present/@Area2D@85400" to="tml_present/@Area2D@85400" method="_on_body_exited"]
 [connection signal="body_entered" from="tml_present/RemoteMoveTile" to="tml_present/RemoteMoveTile" method="_on_body_entered"]
-[connection signal="body_entered" from="tml_future/@Area2D@74848" to="tml_future/@Area2D@74848" method="_on_body_entered"]
-[connection signal="body_entered" from="tml_future/@Area2D@74849" to="tml_future/@Area2D@74849" method="_on_body_entered"]
+[connection signal="body_exited" from="tml_present/RemoteMoveTile" to="tml_present/RemoteMoveTile" method="_on_body_exited"]
+[connection signal="body_entered" from="tml_future/@Area2D@85403" to="tml_future/@Area2D@85403" method="_on_body_entered"]
+[connection signal="body_exited" from="tml_future/@Area2D@85403" to="tml_future/@Area2D@85403" method="_on_body_exited"]
+[connection signal="body_entered" from="tml_future/@Area2D@85404" to="tml_future/@Area2D@85404" method="_on_body_entered"]
+[connection signal="body_exited" from="tml_future/@Area2D@85404" to="tml_future/@Area2D@85404" method="_on_body_exited"]

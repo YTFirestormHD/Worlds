@@ -1,15 +1,24 @@
 class_name RemoteMoveTile
 extends InteractiveTile
 
+var in_range: bool = false
+
 
 func interact(player: CharacterBody2D) -> void:
-	#print(player.global_position.distance_to(self.global_position))
-	await Input.is_action_just_pressed("dash")
-	print("test")
-	#while player.global_position.distance_to(self.global_position) < 20:	
-		
+	in_range = true
 
-# Called when the node enters the scene tree for the first time.
+
+func leave(player: CharacterBody2D) -> void:
+	in_range = false
+
+
+func _input(event: InputEvent) -> void:
+	if Input.is_action_just_pressed("tile_interact") and in_range:
+		print("you interacted successfully")
+		for i in self.get_children():
+			remove_child(i)
+
+
 func _ready() -> void:
 	pass # Replace with function body.
 

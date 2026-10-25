@@ -9,10 +9,8 @@ extends InteractiveTile
 
 
 func interact(player: CharacterBody2D) -> void:
-	
-	player.velocity.y = (-bounce_force) #change player velocity to move upward
-	
 	$AnimatedSprite2D.play("bounce")
+	player.velocity.y = (-bounce_force) #change player velocity to move upward
 
 
 # Called when the node enters the scene tree for the first time.
@@ -31,7 +29,6 @@ func _process(delta: float) -> void:
 
 
 func _on_animated_sprite_2d_animation_finished() -> void:
-	
 	#return to default texture after playing animation
 	$AnimatedSprite2D.frame = 0
 
@@ -55,6 +52,3 @@ func _on_animated_sprite_2d_frame_changed() -> void:
 		4:
 			collision_shape.shape.size.y = 20
 			collision_shape.position.y = -2
-		5:
-			collision_shape.shape.size.y = 17
-			collision_shape.position.y = -0.5

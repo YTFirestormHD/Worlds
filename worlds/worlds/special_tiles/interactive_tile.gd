@@ -3,12 +3,23 @@ extends Area2D
 
 
 func interact(player: CharacterBody2D) -> void:
-	print("interact")
+	#print("interact")
 	pass
+
+
+func leave(player: CharacterBody2D) -> void:
+	#print("left area of effect")
+	pass
+
 
 func _on_body_entered(body: Node2D) -> void:
 	if body is CharacterBody2D:
 		interact(body)
+
+
+func _on_body_exited(body: Node2D) -> void:
+	if body is CharacterBody2D:
+		leave(body)
 
 
 # Called when the node enters the scene tree for the first time.
