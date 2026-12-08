@@ -7,6 +7,8 @@
 [ext_resource type="Texture2D" uid="uid://b232i8trvgijn" path="res://worlds/levels/assets/future.png" id="5_r886q"]
 [ext_resource type="Texture2D" uid="uid://cdbvoh86lrqpl" path="res://worlds/levels/assets/present.png" id="6_tmu5r"]
 [ext_resource type="Texture2D" uid="uid://cu8wvhk83lo0l" path="res://worlds/levels/assets/past.png" id="7_wcmdn"]
+[ext_resource type="PackedScene" uid="uid://btntaq15gq2yn" path="res://worlds/special_tiles/remote_interact_tile/remote_interact_tile.tscn" id="8_wkdu5"]
+[ext_resource type="PackedScene" uid="uid://dnfgy1oic5spy" path="res://worlds/special_tiles/disappearing_tile/disappearing_tile.tscn" id="9_h0jba"]
 
 [sub_resource type="PackedScene" id="PackedScene_wkdu5"]
 _bundled = {
@@ -344,5 +346,12 @@ position = Vector2(15, 142)
 
 [node name="SharedObjects" type="Node2D" parent="." unique_id=684915799]
 
-[connection signal="body_entered" from="tml_shared/BounceTile" to="tml_shared/BounceTile" method="_on_body_entered"]
-[connection signal="body_exited" from="tml_shared/BounceTile" to="tml_shared/BounceTile" method="_on_body_exited"]
+[node name="RemoteMoveTile" parent="SharedObjects" unique_id=433460531 instance=ExtResource("8_wkdu5")]
+position = Vector2(24, 200)
+
+[node name="DisappearingTile" parent="SharedObjects" unique_id=985414683 instance=ExtResource("9_h0jba")]
+position = Vector2(56, 200)
+
+[connection signal="body_entered" from="tml_shared/@Area2D@72951" to="tml_shared/@Area2D@72951" method="_on_body_entered"]
+[connection signal="body_exited" from="tml_shared/@Area2D@72951" to="tml_shared/@Area2D@72951" method="_on_body_exited"]
+[connection signal="activated" from="SharedObjects/RemoteMoveTile" to="SharedObjects/DisappearingTile" method="trigger"]

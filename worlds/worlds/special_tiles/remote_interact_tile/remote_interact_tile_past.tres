@@ -1,0 +1,39 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bchxkpb6ulg8s"]
+
+[ext_resource type="Texture2D" uid="uid://4dj5wid5u56r" path="res://worlds/special_tiles/remote_interact_tile/remote_interact_tile_past.png" id="1_hhbnf"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e6xx7"]
+atlas = ExtResource("1_hhbnf")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0r7j4"]
+atlas = ExtResource("1_hhbnf")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4w6kn"]
+atlas = ExtResource("1_hhbnf")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vflvk"]
+atlas = ExtResource("1_hhbnf")
+region = Rect2(0, 0, 16, 16)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e6xx7")
+}, {
+"duration": 20.0,
+"texture": SubResource("AtlasTexture_0r7j4")
+}, {
+"duration": 6.0,
+"texture": SubResource("AtlasTexture_4w6kn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vflvk")
+}],
+"loop": 0,
+"name": &"activate",
+"speed": 20.0
+}]
