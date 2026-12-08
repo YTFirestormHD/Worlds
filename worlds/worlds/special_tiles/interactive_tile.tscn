@@ -9,12 +9,14 @@ size = Vector2(16, 16)
 size = Vector2(16, 16)
 
 [node name="InteractiveTile" type="Area2D" unique_id=433460531]
+collision_layer = 8
 script = ExtResource("1_0mahh")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2137021693]
 shape = SubResource("RectangleShape2D_brlcu")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1684384932]
+collision_layer = 8
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=237712099]
 shape = SubResource("RectangleShape2D_75rhp")

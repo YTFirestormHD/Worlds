@@ -7,7 +7,7 @@
 
 [node name="tml_past" type="TileMapLayer" parent="." unique_id=1715854029 groups=["play_tmls"]]
 texture_filter = 1
-tile_map_data = PackedByteArray("AAAUAA0ABwABAAMAAAATAA0ABwABAAMAAAASAA0ABwABAAMAAAARAA0ABwABAAMAAAAQAA0ABwABAAMAAAAPAA0ABwABAAMAAAAOAA0ABwABAAMAAAANAA0ABwABAAMAAAAMAA0ABwABAAMAAAALAA0ABwABAAMAAAAIAA0ABwABAAMAAAAHAA0ABwABAAMAAAAGAA0ABwABAAMAAAAFAA0ABwABAAMAAAAJAA0ABwABAAMAAAAKAA0ABwABAAMAAAA=")
+tile_map_data = PackedByteArray("AAAUAA0ABwABAAMAAAATAA0ABwABAAMAAAASAA0ABwABAAMAAAARAA0ABwABAAMAAAAQAA0ABwABAAMAAAAPAA0ABwABAAMAAAAOAA0ABwABAAMAAAANAA0ABwABAAMAAAAMAA0ABwABAAMAAAALAA0ABwABAAMAAAAIAA0ABwABAAMAAAAHAA0ABwABAAMAAAAGAA0ABwABAAMAAAAFAA0ABwABAAMAAAAJAA0ABwABAAMAAAAKAA0ABwABAAMAAAASAAwAAQAAAAAAAgAUAAwAAQAAAAAAAgA=")
 tile_set = ExtResource("1_uyldh")
 
 [node name="tml_present" type="TileMapLayer" parent="." unique_id=1962557692 groups=["play_tmls"]]
@@ -21,13 +21,17 @@ tile_set = ExtResource("1_uyldh")
 [node name="player" parent="." unique_id=1863259176 instance=ExtResource("2_p4khi")]
 position = Vector2(171, 165)
 
+[connection signal="body_entered" from="tml_past/BounceTile" to="tml_past/BounceTile" method="_on_body_entered"]
+[connection signal="body_exited" from="tml_past/BounceTile" to="tml_past/BounceTile" method="_on_body_exited"]
+[connection signal="body_entered" from="tml_past/@Area2D@31518" to="tml_past/@Area2D@31518" method="_on_body_entered"]
+[connection signal="body_exited" from="tml_past/@Area2D@31518" to="tml_past/@Area2D@31518" method="_on_body_exited"]
 [connection signal="body_entered" from="tml_present/BounceTile" to="tml_present/BounceTile" method="_on_body_entered"]
 [connection signal="body_exited" from="tml_present/BounceTile" to="tml_present/BounceTile" method="_on_body_exited"]
-[connection signal="body_entered" from="tml_present/@Area2D@73226" to="tml_present/@Area2D@73226" method="_on_body_entered"]
-[connection signal="body_exited" from="tml_present/@Area2D@73226" to="tml_present/@Area2D@73226" method="_on_body_exited"]
+[connection signal="body_entered" from="tml_present/@Area2D@31519" to="tml_present/@Area2D@31519" method="_on_body_entered"]
+[connection signal="body_exited" from="tml_present/@Area2D@31519" to="tml_present/@Area2D@31519" method="_on_body_exited"]
 [connection signal="body_entered" from="tml_present/RemoteMoveTile" to="tml_present/RemoteMoveTile" method="_on_body_entered"]
 [connection signal="body_exited" from="tml_present/RemoteMoveTile" to="tml_present/RemoteMoveTile" method="_on_body_exited"]
-[connection signal="body_entered" from="tml_future/@Area2D@73227" to="tml_future/@Area2D@73227" method="_on_body_entered"]
-[connection signal="body_exited" from="tml_future/@Area2D@73227" to="tml_future/@Area2D@73227" method="_on_body_exited"]
-[connection signal="body_entered" from="tml_future/@Area2D@73228" to="tml_future/@Area2D@73228" method="_on_body_entered"]
-[connection signal="body_exited" from="tml_future/@Area2D@73228" to="tml_future/@Area2D@73228" method="_on_body_exited"]
+[connection signal="body_entered" from="tml_future/BounceTile" to="tml_future/BounceTile" method="_on_body_entered"]
+[connection signal="body_exited" from="tml_future/BounceTile" to="tml_future/BounceTile" method="_on_body_exited"]
+[connection signal="body_entered" from="tml_future/@Area2D@31520" to="tml_future/@Area2D@31520" method="_on_body_entered"]
+[connection signal="body_exited" from="tml_future/@Area2D@31520" to="tml_future/@Area2D@31520" method="_on_body_exited"]

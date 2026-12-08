@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://clo4h8frk72b7"
-path="res://.godot/imported/bounce_tile_future-Sheet.png-ff8a323fa1493a0e42882be67e7f133c.ctex"
+path="res://.godot/imported/bounce_tile_future.png-c78abe3e450a81ab5a7cdae9068f0222.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://worlds/special_tiles/bounce_tile/bounce_tile_future-Sheet.png"
-dest_files=["res://.godot/imported/bounce_tile_future-Sheet.png-ff8a323fa1493a0e42882be67e7f133c.ctex"]
+source_file="res://worlds/special_tiles/bounce_tile/bounce_tile_future.png"
+dest_files=["res://.godot/imported/bounce_tile_future.png-c78abe3e450a81ab5a7cdae9068f0222.ctex"]
 
 [params]
 
