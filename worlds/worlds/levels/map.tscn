@@ -1,18 +1,67 @@
 [gd_scene format=4 uid="uid://djka0grm4celr"]
 
-[ext_resource type="PackedScene" uid="uid://di5l74ngrpchc" path="res://worlds/special_tiles/bounce_tile/bounce_tile_present.tscn" id="2_lcow7"]
+[ext_resource type="SpriteFrames" uid="uid://dgocbgqrbyrc0" path="res://worlds/special_tiles/bounce_tile/bounce_tile_present.tres" id="2_ncct5"]
 [ext_resource type="PackedScene" uid="uid://bqs3w43pgqa6q" path="res://worlds/player/player.tscn" id="2_rht04"]
-[ext_resource type="PackedScene" uid="uid://cjqu8h1ghmof2" path="res://worlds/special_tiles/bounce_tile/bounce_tile_past.tscn" id="3_wkdu5"]
-[ext_resource type="PackedScene" uid="uid://cr4rssaosbxuf" path="res://worlds/special_tiles/bounce_tile/bounce_tile_future.tscn" id="4_h0jba"]
+[ext_resource type="SpriteFrames" uid="uid://07r3q6upr5gf" path="res://worlds/special_tiles/bounce_tile/bounce_tile_past.tres" id="3_lcow7"]
+[ext_resource type="PackedScene" uid="uid://dmdl326mo3gmg" path="res://worlds/special_tiles/bounce_tile/bounce_tile.tscn" id="4_lcow7"]
 [ext_resource type="Texture2D" uid="uid://b232i8trvgijn" path="res://worlds/levels/assets/future.png" id="5_r886q"]
 [ext_resource type="Texture2D" uid="uid://cdbvoh86lrqpl" path="res://worlds/levels/assets/present.png" id="6_tmu5r"]
 [ext_resource type="Texture2D" uid="uid://cu8wvhk83lo0l" path="res://worlds/levels/assets/past.png" id="7_wcmdn"]
 
+[sub_resource type="PackedScene" id="PackedScene_wkdu5"]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array()],
+"names": PackedStringArray("BounceTile", "AnimatedSprite2D", "sprite_frames"),
+"node_count": 2,
+"node_ids": PackedInt32Array(433460531, 451004797),
+"node_paths": [NodePath(".")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 0, 0, 1073741824, -1, 2147483647, 262145, -1, 1, 2, 1, 0),
+"variants": [ExtResource("4_lcow7"), ExtResource("2_ncct5")],
+"version": 3
+}
+
+[sub_resource type="PackedScene" id="PackedScene_h0jba"]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array()],
+"names": PackedStringArray("BounceTile", "AnimatedSprite2D", "sprite_frames"),
+"node_count": 2,
+"node_ids": PackedInt32Array(433460531, 451004797),
+"node_paths": [NodePath(".")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 0, 0, 1073741824, -1, 2147483647, 262145, -1, 1, 2, 1, 0),
+"variants": [ExtResource("4_lcow7"), ExtResource("3_lcow7")],
+"version": 3
+}
+
+[sub_resource type="PackedScene" id="PackedScene_r886q"]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("BounceTile"),
+"node_count": 1,
+"node_ids": PackedInt32Array(433460531),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 0, 0),
+"variants": [ExtResource("4_lcow7")],
+"version": 3
+}
+
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_ncct5"]
 resource_name = "BounceTile"
-scenes/1/scene = ExtResource("2_lcow7")
-scenes/2/scene = ExtResource("3_wkdu5")
-scenes/3/scene = ExtResource("4_h0jba")
+scenes/1/scene = SubResource("PackedScene_wkdu5")
+scenes/2/scene = SubResource("PackedScene_h0jba")
+scenes/3/scene = SubResource("PackedScene_r886q")
+scenes/4/scene = ExtResource("4_lcow7")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lcow7"]
 texture = ExtResource("5_r886q")
@@ -90,9 +139,10 @@ sources/7 = SubResource("TileSetAtlasSource_wcmdn")
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_lcow7"]
 resource_name = "BounceTile"
-scenes/1/scene = ExtResource("2_lcow7")
-scenes/2/scene = ExtResource("3_wkdu5")
-scenes/3/scene = ExtResource("4_h0jba")
+scenes/1/scene = SubResource("PackedScene_wkdu5")
+scenes/2/scene = SubResource("PackedScene_h0jba")
+scenes/3/scene = SubResource("PackedScene_r886q")
+scenes/4/scene = ExtResource("4_lcow7")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wkdu5"]
 texture = ExtResource("5_r886q")
@@ -157,7 +207,7 @@ texture = ExtResource("7_wcmdn")
 10:6/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_tmu5r"]
-physics_layer_0/collision_layer = 1
+physics_layer_0/collision_layer = 2
 sources/1 = SubResource("TileSetScenesCollectionSource_lcow7")
 sources/4 = SubResource("TileSetAtlasSource_wkdu5")
 sources/5 = SubResource("TileSetAtlasSource_h0jba")
@@ -165,9 +215,7 @@ sources/7 = SubResource("TileSetAtlasSource_r886q")
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_w6kul"]
 resource_name = "BounceTile"
-scenes/1/scene = ExtResource("2_lcow7")
-scenes/2/scene = ExtResource("3_wkdu5")
-scenes/3/scene = ExtResource("4_h0jba")
+scenes/4/scene = ExtResource("4_lcow7")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cemv7"]
 texture = ExtResource("5_r886q")
@@ -259,30 +307,42 @@ texture = ExtResource("7_wcmdn")
 10:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
 [sub_resource type="TileSet" id="TileSet_8ly1r"]
-physics_layer_0/collision_layer = 1
+physics_layer_0/collision_layer = 4
 sources/1 = SubResource("TileSetScenesCollectionSource_w6kul")
 sources/4 = SubResource("TileSetAtlasSource_cemv7")
 sources/5 = SubResource("TileSetAtlasSource_2kv5b")
 sources/7 = SubResource("TileSetAtlasSource_p7o0f")
 
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_wkdu5"]
+resource_name = "Tiles"
+scenes/1/scene = ExtResource("4_lcow7")
+
+[sub_resource type="TileSet" id="TileSet_5uobq"]
+sources/0 = SubResource("TileSetScenesCollectionSource_wkdu5")
+
 [node name="Map" type="Node2D" unique_id=103072202]
 
 [node name="tml_past" type="TileMapLayer" parent="." unique_id=1715854029 groups=["play_tmls"]]
 texture_filter = 1
-tile_map_data = PackedByteArray("AAAGAAwAAQAAAAAAAgAAAA0ABwABAAEAAAABAA0ABwABAAEAAAACAA0ABwABAAEAAAADAA0ABwABAAEAAAAEAA0ABwABAAEAAAAFAA0ABwABAAEAAAAGAA0ABwABAAEAAAA=")
+tile_map_data = PackedByteArray("AAAAAA0ABwABAAEAAAABAA0ABwABAAEAAAACAA0ABwABAAEAAAADAA0ABwABAAEAAAAEAA0ABwABAAEAAAAFAA0ABwABAAEAAAAGAA0ABwABAAEAAAA=")
 tile_set = SubResource("TileSet_w6kul")
 
 [node name="tml_present" type="TileMapLayer" parent="." unique_id=1962557692 groups=["play_tmls"]]
-tile_map_data = PackedByteArray("AAAAAA0ABQAHAAEAAAABAA0ABQAHAAEAAAACAA0ABQAHAAEAAAADAA0ABQAHAAEAAAAEAA0ABQAHAAEAAAAFAA0ABQAHAAEAAAAGAA0ABQAHAAEAAAAGAAwAAQAAAAAAAQA=")
+tile_map_data = PackedByteArray("AAAAAA0ABQAHAAEAAAABAA0ABQAHAAEAAAACAA0ABQAHAAEAAAADAA0ABQAHAAEAAAAEAA0ABQAHAAEAAAAFAA0ABQAHAAEAAAAGAA0ABQAHAAEAAAA=")
 tile_set = SubResource("TileSet_tmu5r")
 
 [node name="tml_future" type="TileMapLayer" parent="." unique_id=790844315 groups=["play_tmls"]]
-tile_map_data = PackedByteArray("AAAGAA0ABAABAAEAAAAFAA0ABAABAAEAAAAEAA0ABAABAAEAAAADAA0ABAABAAEAAAACAA0ABAABAAEAAAABAA0ABAABAAEAAAAAAA0ABAABAAEAAAAGAAwAAQAAAAAAAwA=")
+tile_map_data = PackedByteArray("AAAGAA0ABAABAAEAAAAFAA0ABAABAAEAAAABAA0ABAABAAEAAAAAAA0ABAABAAEAAAA=")
 tile_set = SubResource("TileSet_8ly1r")
+
+[node name="tml_shared" type="TileMapLayer" parent="." unique_id=1316170041]
+tile_map_data = PackedByteArray("AAAGAAwAAAAAAAAAAQA=")
+tile_set = SubResource("TileSet_5uobq")
 
 [node name="player" parent="." unique_id=1863259176 instance=ExtResource("2_rht04")]
 position = Vector2(15, 142)
 
-[connection signal="body_entered" from="tml_past/BounceTile" to="tml_past/BounceTile" method="_on_body_entered"]
-[connection signal="body_entered" from="tml_present/@Area2D@30721" to="tml_present/@Area2D@30721" method="_on_body_entered"]
-[connection signal="body_entered" from="tml_future/@Area2D@30722" to="tml_future/@Area2D@30722" method="_on_body_entered"]
+[node name="SharedObjects" type="Node2D" parent="." unique_id=684915799]
+
+[connection signal="body_entered" from="tml_shared/BounceTile" to="tml_shared/BounceTile" method="_on_body_entered"]
+[connection signal="body_exited" from="tml_shared/BounceTile" to="tml_shared/BounceTile" method="_on_body_exited"]

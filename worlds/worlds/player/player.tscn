@@ -38,4 +38,4 @@ one_shot = true
 
 [node name="Airjump" parent="." unique_id=475600409 instance=ExtResource("4_tw8ga")]
 
-[node name="DimensionHandler" parent="." unique_id=224719298 instance=ExtResource("5_tw8ga")]
+[node name="DimensionHandler" parent="." unique_id=224719298 groups=["dimension_handler"] instance=ExtResource("5_tw8ga")]

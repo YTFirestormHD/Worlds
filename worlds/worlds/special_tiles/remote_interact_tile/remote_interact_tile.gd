@@ -1,5 +1,7 @@
-class_name RemoteMoveTile
+class_name RemoteInteractTile
 extends InteractiveTile
+
+signal activated
 
 var in_range: bool = false
 
@@ -14,9 +16,8 @@ func leave(player: CharacterBody2D) -> void:
 
 func _input(event: InputEvent) -> void:
 	if Input.is_action_just_pressed("tile_interact") and in_range:
-		print("you interacted successfully")
-		for i in self.get_children():
-			remove_child(i)
+		#$AnimatedSprite2D.play("activate")
+		activated.emit()
 
 
 func _ready() -> void:

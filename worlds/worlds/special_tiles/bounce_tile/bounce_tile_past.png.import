@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cefw7fxj10idm"
-path="res://.godot/imported/bounce_tile_present-Sheet.png-16f2d6810843e50bba8c06899dd5a825.ctex"
+uid="uid://udpicpwprxcb"
+path="res://.godot/imported/bounce_tile_past.png-f73ed6adfea975fc999f66e3ceca523b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://worlds/special_tiles/bounce_tile/bounce_tile_present-Sheet.png"
-dest_files=["res://.godot/imported/bounce_tile_present-Sheet.png-16f2d6810843e50bba8c06899dd5a825.ctex"]
+source_file="res://worlds/special_tiles/bounce_tile/bounce_tile_past.png"
+dest_files=["res://.godot/imported/bounce_tile_past.png-f73ed6adfea975fc999f66e3ceca523b.ctex"]
 
 [params]
 

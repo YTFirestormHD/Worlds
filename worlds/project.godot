@@ -87,6 +87,13 @@ tile_interact={
 ]
 }
 
+[layer_names]
+
+2d_physics/layer_1="past"
+2d_physics/layer_2="present"
+2d_physics/layer_3="future"
+2d_physics/layer_4="shared"
+
 [physics]
 
 common/physics_ticks_per_second=120

@@ -1,6 +1,6 @@
 [gd_resource type="TileSet" format=3 uid="uid://d184y04ohhmoh"]
 
-[ext_resource type="PackedScene" uid="uid://btntaq15gq2yn" path="res://worlds/special_tiles/remote_move_tile/remote_move_tile.tscn" id="1_k4ke4"]
+[ext_resource type="PackedScene" uid="uid://btntaq15gq2yn" path="res://worlds/special_tiles/remote_interact_tile/remote_interact_tile.tscn" id="1_k4ke4"]
 [ext_resource type="PackedScene" uid="uid://di5l74ngrpchc" path="res://worlds/special_tiles/bounce_tile/bounce_tile_present.tscn" id="2_auscg"]
 [ext_resource type="PackedScene" uid="uid://cjqu8h1ghmof2" path="res://worlds/special_tiles/bounce_tile/bounce_tile_past.tscn" id="3_k83kt"]
 [ext_resource type="Texture2D" uid="uid://b232i8trvgijn" path="res://worlds/levels/assets/future.png" id="4_auscg"]
