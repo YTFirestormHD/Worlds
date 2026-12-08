@@ -13,7 +13,7 @@ func _ready() -> void:
 	current_tml = "tml_present"
 	#current_tml = used_tmls["tml_present"]
 	play_tmls = get_tree().get_nodes_in_group("play_tmls")
-	print(play_tmls)
+	#print(play_tmls)
 	update_tml()
 
 
@@ -29,7 +29,7 @@ func update_tml():
 		else:
 			i.visible = false
 	
-	print(player)
+	#print(player)
 	player.set_collision_mask_value(1, current_tml == "tml_past")
 	player.set_collision_mask_value(2, current_tml == "tml_present")
 	player.set_collision_mask_value(3, current_tml == "tml_future")

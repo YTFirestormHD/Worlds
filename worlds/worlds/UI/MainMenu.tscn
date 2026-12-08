@@ -33,7 +33,7 @@ load_button = NodePath("UI/MainGroup/MenuButtons/MarginContainer3/Load")
 quit_button = NodePath("UI/MainGroup/MenuButtons/MarginContainer5/Quit")
 info = NodePath("UI/MainGroup/Info")
 copyright = NodePath("UI/MainGroup/Info/Copyright")
-version = NodePath("UI/MainGroup/Info/Version")
+version = NodePath("UI/MainGroup/Info/VERSION!!!")
 settings_group = NodePath("UI/SettingGroup")
 settings = NodePath("UI/SettingGroup/Settings")
 master_vol = NodePath("UI/SettingGroup/VBoxContainer/HBoxContainer/VBoxContainer2/Master")
@@ -194,10 +194,10 @@ theme_override_font_sizes/font_size = 14
 text = "©2026 Worlds dev team"
 horizontal_alignment = 2
 
-[node name="Version" type="Label" parent="UI/MainGroup/Info" unique_id=847972872]
+[node name="VERSION!!!" type="Label" parent="UI/MainGroup/Info" unique_id=847972872]
 layout_mode = 2
 theme_override_font_sizes/font_size = 14
-text = "Alpha 0.0.1"
+text = "Alpha 0.0.2"
 horizontal_alignment = 2
 
 [node name="SettingGroup" type="Control" parent="UI" unique_id=1059281731]
