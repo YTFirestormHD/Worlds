@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://nj3h8avy08f1"]
 
-[ext_resource type="Script" path="res://worlds/special_tiles/kill_zone.gd" id="1_5wkvc"]
+[ext_resource type="Script" uid="uid://bxqqoqwnnka1e" path="res://worlds/special_tiles/kill_zone/kill_zone.gd" id="1_5wkvc"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_p5uxa"]
 size = Vector2(64, 64)

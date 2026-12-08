@@ -1,0 +1,7 @@
+[gd_resource type="StyleBoxFlat" format=3 uid="uid://bqstwmcbr8s6p"]
+
+[resource]
+bg_color = Color(0.45855796, 0.9111912, 0.71553713, 0.5647059)
+skew = Vector2(0.33, 0)
+border_width_left = 2
+border_width_right = 2

@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://1rw0lkssfixq" path="res://test_moritz/bounce_tile_past.tscn" id="6_n6x0v"]
 [ext_resource type="PackedScene" uid="uid://2u1oqo02etsk" path="res://worlds/player/dimension_handler.tscn" id="6_yyc8s"]
 [ext_resource type="PackedScene" uid="uid://d3qumv7qse6ap" path="res://worlds/special_tiles/cam_limit/cam_limit.tscn" id="8_1p381"]
-[ext_resource type="PackedScene" path="res://worlds/special_tiles/kill_zone/death_plane.tscn" id="8_5p84i"]
+[ext_resource type="PackedScene" uid="uid://nj3h8avy08f1" path="res://worlds/special_tiles/kill_zone/kill_zone.tscn" id="8_5p84i"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fng13"]
 texture = ExtResource("4_ug6fx")
@@ -184,10 +184,10 @@ sources/2 = SubResource("TileSetScenesCollectionSource_7xagb")
 sources/4 = SubResource("TileSetAtlasSource_n6x0v")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5p84i"]
-size = Vector2(1408, 547)
+size = Vector2(1408, 489)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_m5mni"]
-size = Vector2(2738, 27)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1p381"]
+size = Vector2(2984, 64)
 
 [node name="Node2D" type="Node2D" unique_id=1136274975]
 script = ExtResource("1_gjin6")
@@ -209,14 +209,22 @@ tile_set = ExtResource("4_0poel")
 [node name="cam_limit" parent="." unique_id=1441450960 instance=ExtResource("8_1p381")]
 
 [node name="CollisionShape2D" parent="cam_limit" index="0" unique_id=876584666]
-position = Vector2(608, 157.5)
+position = Vector2(608, 128.5)
 shape = SubResource("RectangleShape2D_5p84i")
 
-[node name="death_plane" parent="." unique_id=597017854 instance=ExtResource("8_5p84i")]
+[node name="kill_zone" parent="." unique_id=597017854 instance=ExtResource("8_5p84i")]
 
-[node name="CollisionShape2D" parent="death_plane" index="0" unique_id=1914387268]
-position = Vector2(608, 524)
-shape = SubResource("RectangleShape2D_m5mni")
+[node name="kill_zone" parent="kill_zone" index="0" unique_id=1914387268]
+position = Vector2(704, 453)
+shape = SubResource("RectangleShape2D_1p381")
+
+[connection signal="body_entered" from="tml_past/InteractiveTile" to="tml_past/InteractiveTile" method="_on_body_entered"]
+[connection signal="body_entered" from="tml_present/InteractiveTile" to="tml_present/InteractiveTile" method="_on_body_entered"]
+[connection signal="body_entered" from="tml_present/@Area2D@30769" to="tml_present/@Area2D@30769" method="_on_body_entered"]
+[connection signal="body_entered" from="tml_present/@Area2D@30770" to="tml_present/@Area2D@30770" method="_on_body_entered"]
+[connection signal="body_entered" from="tml_present/@Area2D@30771" to="tml_present/@Area2D@30771" method="_on_body_entered"]
+[connection signal="body_entered" from="tml_present/@Area2D@30772" to="tml_present/@Area2D@30772" method="_on_body_entered"]
+[connection signal="body_entered" from="tml_present/@Area2D@30773" to="tml_present/@Area2D@30773" method="_on_body_entered"]
 
 [editable path="cam_limit"]
-[editable path="death_plane"]
+[editable path="kill_zone"]

@@ -269,20 +269,23 @@ sources/7 = SubResource("TileSetAtlasSource_p7o0f")
 
 [node name="tml_past" type="TileMapLayer" parent="." unique_id=1715854029 groups=["play_tmls"]]
 texture_filter = 1
-tile_map_data = PackedByteArray("AAAGAAwAAQAAAAAAAgAAAA0ABwABAAEAAAABAA0ABwABAAEAAAACAA0ABwABAAEAAAADAA0ABwABAAEAAAAEAA0ABwABAAEAAAAFAA0ABwABAAEAAAAGAA0ABwABAAEAAAA=")
+tile_map_data = PackedByteArray("AAAGAAwAAQAAAAAAAgAAAA0ABwABAAEAAAABAA0ABwABAAEAAAACAA0ABwABAAEAAAADAA0ABwABAAEAAAAEAA0ABwABAAEAAAAFAA0ABwABAAEAAAAGAA0ABwABAAEAAAAHAAIABwABAAMAAAAHAAMABwABAAMAAAA=")
 tile_set = SubResource("TileSet_w6kul")
 
 [node name="tml_present" type="TileMapLayer" parent="." unique_id=1962557692 groups=["play_tmls"]]
-tile_map_data = PackedByteArray("AAAAAA0ABQAHAAEAAAABAA0ABQAHAAEAAAACAA0ABQAHAAEAAAADAA0ABQAHAAEAAAAEAA0ABQAHAAEAAAAFAA0ABQAHAAEAAAAGAA0ABQAHAAEAAAAGAAwAAQAAAAAAAQA=")
+tile_map_data = PackedByteArray("AAAAAA0ABQAHAAEAAAABAA0ABQAHAAEAAAACAA0ABQAHAAEAAAADAA0ABQAHAAEAAAAEAA0ABQAHAAEAAAAFAA0ABQAHAAEAAAAGAA0ABQAHAAEAAAAGAAwAAQAAAAAAAQAHAAIABQAHAAEAAAAHAAMABQAHAAEAAAA=")
 tile_set = SubResource("TileSet_tmu5r")
 
 [node name="tml_future" type="TileMapLayer" parent="." unique_id=790844315 groups=["play_tmls"]]
-tile_map_data = PackedByteArray("AAAGAA0ABAABAAEAAAAFAA0ABAABAAEAAAAEAA0ABAABAAEAAAADAA0ABAABAAEAAAACAA0ABAABAAEAAAABAA0ABAABAAEAAAAAAA0ABAABAAEAAAAGAAwAAQAAAAAAAwA=")
+tile_map_data = PackedByteArray("AAAGAA0ABAABAAEAAAAFAA0ABAABAAEAAAAEAA0ABAABAAEAAAADAA0ABAABAAEAAAACAA0ABAABAAEAAAABAA0ABAABAAEAAAAAAA0ABAABAAEAAAAGAAwAAQAAAAAAAwAHAAIABAABAAEAAAAHAAMABAABAAEAAAA=")
 tile_set = SubResource("TileSet_8ly1r")
 
 [node name="player" parent="." unique_id=1863259176 instance=ExtResource("2_rht04")]
 position = Vector2(15, 142)
 
 [connection signal="body_entered" from="tml_past/BounceTile" to="tml_past/BounceTile" method="_on_body_entered"]
-[connection signal="body_entered" from="tml_present/@Area2D@30721" to="tml_present/@Area2D@30721" method="_on_body_entered"]
-[connection signal="body_entered" from="tml_future/@Area2D@30722" to="tml_future/@Area2D@30722" method="_on_body_entered"]
+[connection signal="body_exited" from="tml_past/BounceTile" to="tml_past/BounceTile" method="_on_body_exited"]
+[connection signal="body_entered" from="tml_present/BounceTile" to="tml_present/BounceTile" method="_on_body_entered"]
+[connection signal="body_exited" from="tml_present/BounceTile" to="tml_present/BounceTile" method="_on_body_exited"]
+[connection signal="body_entered" from="tml_future/@Area2D@24466" to="tml_future/@Area2D@24466" method="_on_body_entered"]
+[connection signal="body_exited" from="tml_future/@Area2D@24466" to="tml_future/@Area2D@24466" method="_on_body_exited"]

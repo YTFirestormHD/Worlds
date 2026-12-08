@@ -1,5 +1,6 @@
 extends Node
 
+var player: Node2D
 var play_tmls = []
 var current_tml
 enum used_tmls {tml_past,tml_present,tml_future}
