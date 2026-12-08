@@ -1,10 +1,8 @@
 [gd_resource type="TileSet" format=3 uid="uid://d184y04ohhmoh"]
 
 [ext_resource type="PackedScene" uid="uid://btntaq15gq2yn" path="res://worlds/special_tiles/remote_interact_tile/remote_interact_tile.tscn" id="1_k4ke4"]
-[ext_resource type="PackedScene" uid="uid://di5l74ngrpchc" path="res://worlds/special_tiles/bounce_tile/bounce_tile_present.tscn" id="2_auscg"]
-[ext_resource type="PackedScene" uid="uid://cjqu8h1ghmof2" path="res://worlds/special_tiles/bounce_tile/bounce_tile_past.tscn" id="3_k83kt"]
 [ext_resource type="Texture2D" uid="uid://b232i8trvgijn" path="res://worlds/levels/assets/future.png" id="4_auscg"]
-[ext_resource type="PackedScene" uid="uid://cr4rssaosbxuf" path="res://worlds/special_tiles/bounce_tile/bounce_tile_future.tscn" id="4_n6see"]
+[ext_resource type="PackedScene" uid="uid://dmdl326mo3gmg" path="res://worlds/special_tiles/bounce_tile/bounce_tile.tscn" id="4_n6see"]
 [ext_resource type="Texture2D" uid="uid://cdbvoh86lrqpl" path="res://worlds/levels/assets/present.png" id="5_n6see"]
 [ext_resource type="Texture2D" uid="uid://cu8wvhk83lo0l" path="res://worlds/levels/assets/past.png" id="6_k4ke4"]
 
@@ -14,8 +12,8 @@ scenes/1/scene = ExtResource("1_k4ke4")
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_k4ke4"]
 resource_name = "BounceTile"
-scenes/1/scene = ExtResource("2_auscg")
-scenes/2/scene = ExtResource("3_k83kt")
+scenes/1/scene = ExtResource("4_n6see")
+scenes/2/scene = ExtResource("4_n6see")
 scenes/3/scene = ExtResource("4_n6see")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_k83kt"]

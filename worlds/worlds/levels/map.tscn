@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://djka0grm4celr"]
 
+[ext_resource type="Script" uid="uid://28lsxhbyaiwk" path="res://worlds/levels/map_player_load.gd" id="1_r886q"]
 [ext_resource type="SpriteFrames" uid="uid://dgocbgqrbyrc0" path="res://worlds/special_tiles/bounce_tile/bounce_tile_present.tres" id="2_ncct5"]
 [ext_resource type="PackedScene" uid="uid://bqs3w43pgqa6q" path="res://worlds/player/player.tscn" id="2_rht04"]
 [ext_resource type="SpriteFrames" uid="uid://07r3q6upr5gf" path="res://worlds/special_tiles/bounce_tile/bounce_tile_past.tres" id="3_lcow7"]
@@ -9,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://cu8wvhk83lo0l" path="res://worlds/levels/assets/past.png" id="7_wcmdn"]
 [ext_resource type="PackedScene" uid="uid://btntaq15gq2yn" path="res://worlds/special_tiles/remote_interact_tile/remote_interact_tile.tscn" id="8_wkdu5"]
 [ext_resource type="PackedScene" uid="uid://dnfgy1oic5spy" path="res://worlds/special_tiles/disappearing_tile/disappearing_tile.tscn" id="9_h0jba"]
+[ext_resource type="PackedScene" uid="uid://nj3h8avy08f1" path="res://worlds/special_tiles/kill_zone/kill_zone.tscn" id="11_tmu5r"]
 
 [sub_resource type="PackedScene" id="PackedScene_wkdu5"]
 _bundled = {
@@ -322,7 +324,11 @@ scenes/1/scene = ExtResource("4_lcow7")
 [sub_resource type="TileSet" id="TileSet_5uobq"]
 sources/0 = SubResource("TileSetScenesCollectionSource_wkdu5")
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r886q"]
+size = Vector2(1152, 30)
+
 [node name="Map" type="Node2D" unique_id=103072202]
+script = ExtResource("1_r886q")
 
 [node name="tml_past" type="TileMapLayer" parent="." unique_id=1715854029 groups=["play_tmls"]]
 texture_filter = 1
@@ -352,6 +358,14 @@ position = Vector2(24, 200)
 [node name="DisappearingTile" parent="SharedObjects" unique_id=985414683 instance=ExtResource("9_h0jba")]
 position = Vector2(56, 200)
 
-[connection signal="body_entered" from="tml_shared/@Area2D@72951" to="tml_shared/@Area2D@72951" method="_on_body_entered"]
-[connection signal="body_exited" from="tml_shared/@Area2D@72951" to="tml_shared/@Area2D@72951" method="_on_body_exited"]
+[node name="kill_zone" parent="." unique_id=597017854 instance=ExtResource("11_tmu5r")]
+
+[node name="kill_zone" parent="kill_zone" index="0" unique_id=1914387268]
+position = Vector2(71, 340)
+shape = SubResource("RectangleShape2D_r886q")
+
+[connection signal="body_entered" from="tml_shared/BounceTile" to="tml_shared/BounceTile" method="_on_body_entered"]
+[connection signal="body_exited" from="tml_shared/BounceTile" to="tml_shared/BounceTile" method="_on_body_exited"]
 [connection signal="activated" from="SharedObjects/RemoteMoveTile" to="SharedObjects/DisappearingTile" method="trigger"]
+
+[editable path="kill_zone"]

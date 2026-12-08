@@ -1,17 +1,15 @@
 extends Node
 
-var player: Node2D
 var play_tmls = []
 var current_tml
-var player: Node2D
 enum used_tmls {tml_past,tml_present,tml_future}
-
 signal dimension_changed(dimension_name: String)
 
+@onready var player = self.get_parent()
+
 # Called when the node enters the scene tree for the first time.
+
 func _ready() -> void:
-	player = self.get_parent()
-	
 	current_tml = "tml_present"
 	#current_tml = used_tmls["tml_present"]
 	play_tmls = get_tree().get_nodes_in_group("play_tmls")
@@ -30,7 +28,8 @@ func update_tml():
 			i.visible = true
 		else:
 			i.visible = false
-		
+	
+	print(player)
 	player.set_collision_mask_value(1, current_tml == "tml_past")
 	player.set_collision_mask_value(2, current_tml == "tml_present")
 	player.set_collision_mask_value(3, current_tml == "tml_future")
