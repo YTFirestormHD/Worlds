@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://dnfgy1oic5spy"]
 
 [ext_resource type="Script" uid="uid://b6tiyqufoi6jv" path="res://worlds/special_tiles/disappearing_tile/disappearing_tile.gd" id="1_s7mwm"]
-[ext_resource type="Texture2D" uid="uid://de4qt1vgiyw2y" path="res://worlds/special_tiles/disappearing_tile/past_default_tile.png" id="2_x2po6"]
-[ext_resource type="Texture2D" uid="uid://b7v0pwpyoxb6a" path="res://worlds/special_tiles/disappearing_tile/present_default_tile.png" id="3_fgpl0"]
-[ext_resource type="Texture2D" uid="uid://cxjcxv6nnq6r3" path="res://worlds/special_tiles/disappearing_tile/future_default_tile.png" id="4_c3417"]
+[ext_resource type="Texture2D" uid="uid://bde10iipjg268" path="res://worlds/levels/assets/past_cracked_tile.png" id="2_x2po6"]
+[ext_resource type="Texture2D" uid="uid://ctvj3ap11djd4" path="res://worlds/levels/assets/present_cracked_tile.png" id="3_fgpl0"]
+[ext_resource type="Texture2D" uid="uid://dp2fp5tdagf7c" path="res://worlds/levels/assets/future_cracked_tile.png" id="4_c3417"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5uobq"]
 size = Vector2(16, 16)

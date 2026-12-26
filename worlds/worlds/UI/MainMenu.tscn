@@ -197,7 +197,7 @@ horizontal_alignment = 2
 [node name="VERSION!!!" type="Label" parent="UI/MainGroup/Info" unique_id=847972872]
 layout_mode = 2
 theme_override_font_sizes/font_size = 14
-text = "Alpha 0.0.2"
+text = "Alpha 0.0.3"
 horizontal_alignment = 2
 
 [node name="SettingGroup" type="Control" parent="UI" unique_id=1059281731]
